@@ -51,6 +51,8 @@ Spring Boot, MySQL.
 | 5 | Nginx como proxy inverso | [semana-05.md](semana-05.md) |
 | 6 | Me dediqué a ver lo que ya había hecho y a crear este repo! | Y un poco de descanso hehe |
 | 7 | VPN interna con wireguard | [semana-07.md](semana-07.md) |
+| 8 | Loki y Grafana | [semana-08.md](semana-08.md) |
+| 9 | Alloy | [semana-09.md](semana-09.md) |
 
 
 ## Seguridad
